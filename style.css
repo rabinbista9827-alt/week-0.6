@@ -1,145 +1,254 @@
 
-/* =========================================
-   WEEK 06 - CSS BOX MODEL
-   Online Business Card
-========================================= */
+/* =====================================
+   WEEK 07 - FLEXBOX LAYOUTS
+===================================== */
 
 
-/* Universal Selector */
+/* Universal Box Model */
+
 * {
     box-sizing: border-box;
 }
 
 
-/* =========================================
-   BODY STYLING
-========================================= */
+/* =====================================
+   BODY
+===================================== */
 
 body {
     background-color: #121212;
+
     font-family: -apple-system, BlinkMacSystemFont,
         'Segoe UI', Roboto, sans-serif;
+
     color: #ffffff;
 
-    /* Outer spacing */
     margin: 0;
-
-    /* Inner spacing */
-    padding: 30px 15px;
+    padding: 20px;
 
     line-height: 1.6;
 }
 
 
-/* =========================================
-   MAIN BUSINESS CARD
-========================================= */
+/* =====================================
+   MAIN CONTAINER
+===================================== */
 
 .container {
-    max-width: 750px;
+    max-width: 1100px;
 
-    /* BOX MODEL: MARGIN */
-    margin: 30px auto;
-
-    /* BOX MODEL: PADDING */
+    margin: 20px auto;
     padding: 25px;
 
-    /* BOX MODEL: BORDER */
     border: 2px solid #333333;
+    border-radius: 15px;
 
-    background-color: #242424;
-    border-radius: 18px;
-
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    background-color: #1b1b1b;
 }
 
 
-/* =========================================
-   PROFILE SECTION
-========================================= */
+/* =====================================
+   HEADER
+===================================== */
 
-.profile {
+.header {
     text-align: center;
 
-    /* Internal spacing */
-    padding: 15px;
+    padding: 20px;
     margin-bottom: 20px;
 }
 
 
-/* Profile Image */
-.profile-image {
-    width: 220px;
-    height: 180px;
+#profile-name {
+    color: #1db954;
+    font-size: 32px;
 
-    object-fit: cover;
+    margin-bottom: 5px;
+}
 
-    border: 3px solid #1db954;
-    border-radius: 15px;
 
-    padding: 3px;
+.subtitle {
+    color: #b3b3b3;
+    margin-top: 5px;
+}
+
+
+/* =====================================
+   FLEXBOX NAVIGATION MENU
+===================================== */
+
+.navigation {
+
+    /* FLEXBOX PARENT */
+    display: flex;
+
+    /* Horizontal arrangement */
+    flex-direction: row;
+
+    /* Distribute menu items */
+    justify-content: space-around;
+
+    /* Align items vertically */
+    align-items: center;
+
+    /* Allow items to move to another line */
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    background-color: #242424;
+
+    padding: 15px;
+    margin-bottom: 25px;
+
+    border: 1px solid #444444;
+    border-radius: 10px;
+}
+
+
+.navigation a {
+    color: #1db954;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 8px 15px;
+
+    border-radius: 6px;
+}
+
+
+.navigation a:hover {
+    background-color: #1db954;
+    color: #121212;
+}
+
+
+/* =====================================
+   HOME SECTION
+===================================== */
+
+.home-section {
+    text-align: center;
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    background-color: #242424;
+
+    border: 1px solid #444444;
+    border-radius: 10px;
+}
+
+
+/* =====================================
+   FLEXBOX HORIZONTAL CARD LAYOUT
+===================================== */
+
+.content-wrapper {
+
+    /* FLEXBOX PARENT */
+    display: flex;
+
+    /* Place cards horizontally */
+    flex-direction: row;
+
+    /* Distribute available space */
+    justify-content: space-between;
+
+    /* Align cards at the top */
+    align-items: stretch;
+
+    /* Space between the cards */
+    gap: 25px;
+
+    /* Prevent overflow */
+    flex-wrap: wrap;
+
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   INDIVIDUAL CARDS
+===================================== */
+
+.card {
+
+    /* Each card takes available space */
+    flex: 1 1 300px;
+
+    min-width: 0;
+
+    background-color: #242424;
+
+    /* BOX MODEL */
+    padding: 25px;
+    margin-bottom: 10px;
+
+    border: 2px solid #333333;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.card h2 {
+    color: #1db954;
     margin-bottom: 15px;
 }
 
 
-/* ID SELECTOR */
-#profile-name {
-    color: #1db954;
-    font-size: 32px;
-    letter-spacing: -0.5px;
+.card h3 {
+    color: #1ed760;
+    margin-top: 20px;
+}
 
-    /* Required spacing */
+
+/* =====================================
+   IMAGE OVERFLOW FIX
+===================================== */
+
+.profile-image {
+
+    /*
+    OLD CODE - COMMENTED OUT
+    width: 1000px;
+    */
+
+    /* NEW RESPONSIVE IMAGE CODE */
+    max-width: 100%;
+
+    width: 100%;
+    height: 200px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border: 3px solid #1db954;
+    border-radius: 10px;
+
+    padding: 3px;
     margin-bottom: 20px;
 }
 
 
-/* CLASS SELECTOR */
+/* =====================================
+   TEXT AND LISTS
+===================================== */
+
+p {
+    color: #dddddd;
+    margin-bottom: 15px;
+}
+
+
 .card-info {
     color: #b3b3b3;
-    font-size: 15px;
-    line-height: 1.6;
-
-    margin-bottom: 20px;
+    font-size: 14px;
 }
 
-
-.intro {
-    color: #eeeeee;
-    font-size: 16px;
-    line-height: 1.8;
-
-    margin-bottom: 20px;
-}
-
-
-/* =========================================
-   HEADINGS
-========================================= */
-
-h2 {
-    color: #1db954;
-    font-size: 23px;
-
-    margin-top: 20px;
-    margin-bottom: 20px;
-}
-
-
-/* =========================================
-   SECTIONS
-========================================= */
-
-section {
-    margin-top: 20px;
-    margin-bottom: 20px;
-
-    padding: 10px;
-}
-
-
-/* =========================================
-   LISTS
-========================================= */
 
 ul,
 ol {
@@ -153,14 +262,18 @@ li {
 }
 
 
-/* =========================================
-   LINKS
-========================================= */
+/* =====================================
+   LINKS SECTION
+===================================== */
+
+.links-section {
+    margin-bottom: 25px;
+}
+
 
 a {
     color: #1db954;
     text-decoration: none;
-    font-weight: 600;
 }
 
 
@@ -170,50 +283,9 @@ a:hover {
 }
 
 
-/* =========================================
-   BUTTON LINK
-========================================= */
-
-.button-link {
-    display: inline-block;
-
-    background-color: #1db954;
-    color: #121212;
-
-    padding: 10px 20px;
-    margin-top: 15px;
-    margin-right: 15px;
-
-    border: 2px solid #1db954;
-    border-radius: 25px;
-}
-
-
-.button-link:hover {
-    background-color: #1ed760;
-    color: #121212;
-    text-decoration: none;
-}
-
-
-/* =========================================
-   DIVIDERS
-========================================= */
-
-hr {
-    border: none;
-    height: 1px;
-
-    background-color: #444444;
-
-    margin-top: 25px;
-    margin-bottom: 25px;
-}
-
-
-/* =========================================
+/* =====================================
    GUESTBOOK FORM
-========================================= */
+===================================== */
 
 form {
     margin-top: 20px;
@@ -227,11 +299,11 @@ form {
 label {
     display: block;
 
+    color: #ffffff;
+    font-weight: bold;
+
     margin-top: 15px;
     margin-bottom: 5px;
-
-    color: #ffffff;
-    font-weight: 600;
 }
 
 
@@ -256,10 +328,7 @@ textarea {
 input:focus,
 textarea:focus {
     outline: none;
-
     border: 2px solid #1db954;
-
-    box-shadow: 0 0 5px rgba(29, 185, 84, 0.5);
 }
 
 
@@ -268,59 +337,52 @@ textarea {
 }
 
 
-/* =========================================
-   SUBMIT BUTTON
-========================================= */
+/* =====================================
+   BUTTON
+===================================== */
 
-.submit-button {
-    display: inline-block;
-
-    margin-top: 15px;
-    margin-right: 15px;
-
-    padding: 12px 25px;
-
+button {
     background-color: #1db954;
     color: #121212;
+
+    padding: 12px 25px;
+    margin-right: 15px;
 
     border: 2px solid #1db954;
     border-radius: 25px;
 
-    font-size: 15px;
     font-weight: bold;
-
     cursor: pointer;
 }
 
 
-.submit-button:hover {
+button:hover {
     background-color: #1ed760;
     border-color: #1ed760;
 }
 
 
-/* =========================================
+/* =====================================
    FOOTER
-========================================= */
+===================================== */
 
 footer {
     text-align: center;
 
     color: #888888;
-    font-size: 13px;
 
-    margin-top: 30px;
-    padding: 15px;
+    padding: 20px;
+    margin-top: 25px;
 
     border-top: 1px solid #444444;
 }
 
 
-/* =========================================
-   MOBILE RESPONSIVE DESIGN
-========================================= */
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
 
     body {
         padding: 10px;
@@ -328,23 +390,28 @@ footer {
 
     .container {
         padding: 15px;
-        margin: 10px auto;
+    }
+
+    /* Stack cards vertically on mobile */
+    .content-wrapper {
+        flex-direction: column;
+    }
+
+    .navigation {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .navigation a {
+        display: block;
     }
 
     #profile-name {
         font-size: 25px;
     }
 
-    .profile-image {
-        width: 180px;
-        height: 150px;
-    }
-
-    h2 {
-        font-size: 20px;
-    }
-
-    .intro {
-        font-size: 14px;
+    .card {
+        width: 100%;
     }
 }
