@@ -17,12 +17,12 @@
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Me</a></li>
-                <li><a href="#interests">Interests</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+                <li><a href="#gallery">Gallery</a></li>
                 <li><a href="#goals">Goals</a></li>
                 <li><a href="#guestbook">Guestbook</a></li>
             </ul>
 
-            <!-- Week 11 Dark Mode Button -->
             <button id="theme-button" class="theme-button" type="button">
                 🌙 Dark Mode
             </button>
@@ -56,7 +56,7 @@
             <div class="card">
                 <img
                     src="https://picsum.photos/600/400"
-                    alt="Profile landscape"
+                    alt="Portfolio profile landscape"
                     class="profile-image"
                 >
 
@@ -72,7 +72,7 @@
                 </p>
             </div>
 
-            <div class="card" id="interests">
+            <div class="card">
                 <h3>My Interests</h3>
 
                 <ul>
@@ -93,6 +93,40 @@
                 </ol>
             </div>
 
+        </div>
+    </section>
+
+    <!-- Week 12: Dynamic Hobby List -->
+    <section id="hobbies" class="section">
+        <h2 class="section-title">My Hobbies and Skills</h2>
+
+        <div class="card hobby-card">
+            <p>
+                These hobbies and skills are displayed dynamically
+                using a JavaScript array and for loop.
+            </p>
+
+            <!-- JavaScript will add the list here -->
+            <div id="hobby-list"></div>
+        </div>
+    </section>
+
+    <!-- Week 12: Optional Hobby Gallery -->
+    <section id="gallery" class="section">
+        <h2 class="section-title">My Hobby Gallery</h2>
+
+        <div class="card gallery-card">
+            <img
+                id="gallery-image"
+                src="https://picsum.photos/id/1015/700/400"
+                alt="Hobby gallery photo"
+            >
+
+            <p id="gallery-counter">Photo 1 of 4</p>
+
+            <button id="next-photo" class="main-button" type="button">
+                Next Photo →
+            </button>
         </div>
     </section>
 
