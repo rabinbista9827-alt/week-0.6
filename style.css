@@ -1,417 +1,265 @@
 
-/* =====================================
-   WEEK 07 - FLEXBOX LAYOUTS
-===================================== */
-
-
-/* Universal Box Model */
-
+/* General Settings */
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
-
-/* =====================================
-   BODY
-===================================== */
+html {
+    scroll-behavior: smooth;
+}
 
 body {
+    font-family: Arial, Helvetica, sans-serif;
     background-color: #121212;
-
-    font-family: -apple-system, BlinkMacSystemFont,
-        'Segoe UI', Roboto, sans-serif;
-
     color: #ffffff;
-
-    margin: 0;
-    padding: 20px;
-
     line-height: 1.6;
 }
 
-
-/* =====================================
-   MAIN CONTAINER
-===================================== */
-
-.container {
-    max-width: 1100px;
-
-    margin: 20px auto;
-    padding: 25px;
-
-    border: 2px solid #333333;
-    border-radius: 15px;
-
-    background-color: #1b1b1b;
+/* Navigation */
+header {
+    background-color: #080808;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
-
-
-/* =====================================
-   HEADER
-===================================== */
-
-.header {
-    text-align: center;
-
-    padding: 20px;
-    margin-bottom: 20px;
-}
-
-
-#profile-name {
-    color: #1db954;
-    font-size: 32px;
-
-    margin-bottom: 5px;
-}
-
-
-.subtitle {
-    color: #b3b3b3;
-    margin-top: 5px;
-}
-
-
-/* =====================================
-   FLEXBOX NAVIGATION MENU
-===================================== */
 
 .navigation {
-
-    /* FLEXBOX PARENT */
     display: flex;
-
-    /* Horizontal arrangement */
-    flex-direction: row;
-
-    /* Distribute menu items */
-    justify-content: space-around;
-
-    /* Align items vertically */
+    justify-content: space-between;
     align-items: center;
-
-    /* Allow items to move to another line */
     flex-wrap: wrap;
-
-    gap: 10px;
-
-    background-color: #242424;
-
-    padding: 15px;
-    margin-bottom: 25px;
-
-    border: 1px solid #444444;
-    border-radius: 10px;
+    gap: 15px;
 }
 
+.logo {
+    color: #1ed760;
+    font-size: 25px;
+}
 
-.navigation a {
-    color: #1db954;
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    list-style: none;
+}
 
+.nav-links a {
+    color: white;
     text-decoration: none;
     font-weight: bold;
-
-    padding: 8px 15px;
-
-    border-radius: 6px;
+    transition: color 0.3s;
 }
 
-
-.navigation a:hover {
-    background-color: #1db954;
-    color: #121212;
+.nav-links a:hover {
+    color: #1ed760;
 }
 
-
-/* =====================================
-   HOME SECTION
-===================================== */
-
-.home-section {
-    text-align: center;
-
-    padding: 25px;
-    margin-bottom: 25px;
-
-    background-color: #242424;
-
-    border: 1px solid #444444;
-    border-radius: 10px;
-}
-
-
-/* =====================================
-   FLEXBOX HORIZONTAL CARD LAYOUT
-===================================== */
-
-.content-wrapper {
-
-    /* FLEXBOX PARENT */
+/* Hero Section */
+.hero {
+    min-height: 420px;
+    padding: 90px 8%;
     display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #202020, #101010);
+}
 
-    /* Place cards horizontally */
-    flex-direction: row;
+.hero-content {
+    max-width: 750px;
+}
 
-    /* Distribute available space */
-    justify-content: space-between;
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
 
-    /* Align cards at the top */
-    align-items: stretch;
+.hero h1 span {
+    color: #1ed760;
+}
 
-    /* Space between the cards */
-    gap: 25px;
+.hero h2 {
+    margin-bottom: 15px;
+    color: #cccccc;
+}
 
-    /* Prevent overflow */
-    flex-wrap: wrap;
-
+.hero p {
     margin-bottom: 25px;
 }
 
+/* General Sections */
+.section {
+    padding: 55px 8%;
+}
 
-/* =====================================
-   INDIVIDUAL CARDS
-===================================== */
+.section-title {
+    color: #1ed760;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Flexbox Cards */
+.content-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
 
 .card {
-
-    /* Each card takes available space */
-    flex: 1 1 300px;
-
-    min-width: 0;
-
-    background-color: #242424;
-
-    /* BOX MODEL */
-    padding: 25px;
-    margin-bottom: 10px;
-
+    background-color: #202020;
     border: 2px solid #333333;
     border-radius: 12px;
-
+    padding: 20px;
+    margin: 10px 0;
+    flex: 1 1 300px;
+    min-width: 0;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
-
-.card h2 {
-    color: #1db954;
-    margin-bottom: 15px;
-}
-
-
 .card h3 {
     color: #1ed760;
-    margin-top: 20px;
+    margin: 15px 0 10px;
 }
 
-
-/* =====================================
-   IMAGE OVERFLOW FIX
-===================================== */
-
-.profile-image {
-
-    /*
-    OLD CODE - COMMENTED OUT
-    width: 1000px;
-    */
-
-    /* NEW RESPONSIVE IMAGE CODE */
-    max-width: 100%;
-
-    width: 100%;
-    height: 200px;
-
-    object-fit: cover;
-
-    display: block;
-
-    border: 3px solid #1db954;
-    border-radius: 10px;
-
-    padding: 3px;
-    margin-bottom: 20px;
-}
-
-
-/* =====================================
-   TEXT AND LISTS
-===================================== */
-
-p {
-    color: #dddddd;
-    margin-bottom: 15px;
-}
-
-
-.card-info {
-    color: #b3b3b3;
-    font-size: 14px;
-}
-
-
-ul,
-ol {
-    padding-left: 25px;
-    color: #dddddd;
-}
-
-
-li {
+.card p {
     margin-bottom: 10px;
 }
 
-
-/* =====================================
-   LINKS SECTION
-===================================== */
-
-.links-section {
-    margin-bottom: 25px;
+.card ul,
+.card ol {
+    padding-left: 25px;
+    margin-bottom: 20px;
 }
 
+/* Profile Image */
+.profile-image {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
 
-a {
-    color: #1db954;
+/* Useful Links */
+.links-card {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.links-card a {
+    color: #1ed760;
     text-decoration: none;
 }
 
-
-a:hover {
-    color: #1ed760;
+.links-card a:hover {
     text-decoration: underline;
 }
 
+/* Buttons */
+.main-button {
+    display: inline-block;
+    background-color: #1ed760;
+    color: #000000;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background-color 0.3s;
+}
 
-/* =====================================
-   GUESTBOOK FORM
-===================================== */
+.main-button:hover {
+    background-color: #17b84e;
+}
+
+/* Guestbook */
+.guestbook-card {
+    max-width: 650px;
+    margin: 0 auto;
+}
 
 form {
-    margin-top: 20px;
-    padding: 15px;
-
-    border: 1px solid #444444;
-    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
-
-
-label {
-    display: block;
-
-    color: #ffffff;
-    font-weight: bold;
-
-    margin-top: 15px;
-    margin-bottom: 5px;
-}
-
 
 input,
 textarea {
     width: 100%;
-
     padding: 12px;
-    margin-bottom: 15px;
-
     border: 1px solid #555555;
-    border-radius: 7px;
-
-    background-color: #333333;
-    color: #ffffff;
-
-    font-family: inherit;
+    border-radius: 6px;
+    background-color: #303030;
+    color: white;
     font-size: 15px;
 }
 
-
 input:focus,
 textarea:focus {
-    outline: none;
-    border: 2px solid #1db954;
+    outline: 2px solid #1ed760;
 }
-
 
 textarea {
     resize: vertical;
 }
 
-
-/* =====================================
-   BUTTON
-===================================== */
-
-button {
-    background-color: #1db954;
-    color: #121212;
-
-    padding: 12px 25px;
-    margin-right: 15px;
-
-    border: 2px solid #1db954;
-    border-radius: 25px;
-
-    font-weight: bold;
-    cursor: pointer;
+#guestbook-messages {
+    margin-top: 20px;
 }
 
-
-button:hover {
-    background-color: #1ed760;
-    border-color: #1ed760;
+.message-item {
+    background-color: #303030;
+    padding: 12px;
+    margin-top: 10px;
+    border-left: 4px solid #1ed760;
+    border-radius: 5px;
 }
 
-
-/* =====================================
-   FOOTER
-===================================== */
-
+/* Footer */
 footer {
+    background-color: #080808;
+    color: #aaaaaa;
     text-align: center;
-
-    color: #888888;
-
-    padding: 20px;
-    margin-top: 25px;
-
-    border-top: 1px solid #444444;
+    padding: 25px;
+    margin-top: 30px;
 }
 
-
-/* =====================================
-   RESPONSIVE DESIGN
-===================================== */
-
+/* Mobile Responsive Design */
 @media (max-width: 700px) {
-
-    body {
-        padding: 10px;
+    .navigation {
+        flex-direction: column;
     }
 
-    .container {
-        padding: 15px;
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
     }
 
-    /* Stack cards vertically on mobile */
+    .hero h1 {
+        font-size: 28px;
+    }
+
     .content-wrapper {
         flex-direction: column;
     }
 
-    .navigation {
-        flex-direction: column;
-        align-items: stretch;
-        text-align: center;
-    }
-
-    .navigation a {
-        display: block;
-    }
-
-    #profile-name {
-        font-size: 25px;
-    }
-
     .card {
         width: 100%;
+    }
+
+    .section {
+        padding: 35px 5%;
     }
 }
