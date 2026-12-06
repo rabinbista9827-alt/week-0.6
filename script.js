@@ -1,6 +1,6 @@
 
 // ======================================
-// WEEK 10: TIME-BASED PERSONALIZED GREETING
+// WEEK 10: TIME-BASED GREETING
 // ======================================
 
 const userName = prompt("What is your name?");
@@ -21,7 +21,7 @@ console.log(`${greeting}, ${userName || "Guest"}!`);
 
 
 // ======================================
-// WEEK 10: AGE AND DAYS LIVED VERIFICATION
+// WEEK 10: AGE AND DAYS LIVED
 // ======================================
 
 const birthYear = Number(prompt("What year were you born?"));
@@ -36,14 +36,10 @@ if (
     console.log("Please enter a valid birth year.");
 } else {
     const age = currentYear - birthYear;
-
     const daysLived = age * 365;
 
     console.log(`Your age is approximately ${age} years.`);
-
-    console.log(
-        `You have lived for approximately ${daysLived} days!`
-    );
+    console.log(`You have lived for approximately ${daysLived} days!`);
 
     if (age >= 18) {
         console.log("You are an adult.");
@@ -57,19 +53,15 @@ if (
 // WEEK 11: DARK MODE TOGGLE
 // ======================================
 
-// Find the dark mode button
 const themeButton = document.querySelector("#theme-button");
 
-// Listen for a click event
 themeButton.addEventListener("click", function() {
 
-    // Toggle the dark-mode class on the body
     document.body.classList.toggle("dark-mode");
 
-    // Check whether dark mode is active
-    const darkModeActive = document.body.classList.contains("dark-mode");
+    const darkModeActive =
+        document.body.classList.contains("dark-mode");
 
-    // Change button text
     if (darkModeActive) {
         themeButton.textContent = "☀️ Light Mode";
         console.log("Dark mode activated!");
@@ -128,3 +120,81 @@ if (guestbookForm) {
         alert("Thank you for signing my guestbook!");
     });
 }
+
+
+// ======================================
+// WEEK 12: HOBBY ARRAY AND FOR LOOP
+// ======================================
+
+// Create an array containing hobbies and skills
+const hobbies = [
+    "Learning Web Development",
+    "Playing Football",
+    "Listening to Music",
+    "Traveling",
+    "Learning English",
+    "Exploring Technology"
+];
+
+// Find the hobby list container in HTML
+const listContainer = document.getElementById("hobby-list");
+
+// Create an unordered list
+const hobbyUl = document.createElement("ul");
+
+// Use a for loop to display every hobby
+for (let i = 0; i < hobbies.length; i++) {
+
+    const li = document.createElement("li");
+
+    li.textContent = hobbies[i];
+
+    hobbyUl.appendChild(li);
+
+    console.log(`Hobby ${i + 1}: ${hobbies[i]}`);
+}
+
+// Add the completed list to the webpage
+listContainer.appendChild(hobbyUl);
+
+
+// ======================================
+// WEEK 12: OPTIONAL HOBBY IMAGE GALLERY
+// ======================================
+
+// Array containing four image URLs
+const galleryImages = [
+    "https://picsum.photos/id/1015/700/400",
+    "https://picsum.photos/id/1018/700/400",
+    "https://picsum.photos/id/1025/700/400",
+    "https://picsum.photos/id/1035/700/400"
+];
+
+// Start with the first image
+let currentIndex = 0;
+
+// Find the gallery elements
+const galleryImage = document.querySelector("#gallery-image");
+const nextPhotoButton = document.querySelector("#next-photo");
+const galleryCounter = document.querySelector("#gallery-counter");
+
+// Listen for the Next Photo button click
+nextPhotoButton.addEventListener("click", function() {
+
+    // Move to the next image
+    currentIndex++;
+
+    // Return to the first image when the end is reached
+    if (currentIndex >= galleryImages.length) {
+        currentIndex = 0;
+    }
+
+    // Update the image on the webpage
+    galleryImage.src = galleryImages[currentIndex];
+
+    // Update the image counter
+    galleryCounter.textContent =
+        `Photo ${currentIndex + 1} of ${galleryImages.length}`;
+
+    console.log(`Showing gallery photo ${currentIndex + 1}`);
+});
