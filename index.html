@@ -5,90 +5,120 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Ravindra Kumar Bista | Online Business Card</title>
+    <title>Ravindra Kumar Bista | Personal Portfolio</title>
 
-    <!-- External CSS Stylesheet -->
+    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Main Business Card -->
+    <!-- Main Website Container -->
     <div class="container">
 
-        <!-- Profile Section -->
-        <header class="profile">
-            <img
-                src="R.JPG"
-                alt="Profile cover image"
-                class="profile-image"
-            >
-
+        <!-- Header -->
+        <header class="header">
             <h1 id="profile-name">Ravindra Kumar Bista</h1>
-
-            <p class="card-info">
-                Student at Seoul Theological University
-            </p>
-
-            <p class="card-info">
-                From Achham, Nepal
-            </p>
-
-            <p class="intro">
-                Hello! My name is Ravindra Kumar Bista.
-                I am from Achham, Nepal, and currently studying
-                at Seoul Theological University in South Korea.
-                I enjoy learning new skills, exploring technology,
-                and improving myself every day.
+            <p class="subtitle">
+                Student | Seoul Theological University | Nepal
             </p>
         </header>
 
-        <hr>
 
-        <!-- About Me -->
-        <section id="about">
-            <h2>About Me</h2>
+        <!-- Navigation Menu -->
+        <nav class="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#interests">Interests</a>
+            <a href="#goals">My Goals</a>
+            <a href="#guestbook">Guestbook</a>
+        </nav>
+
+
+        <!-- Home Section -->
+        <section id="home" class="home-section">
+            <h2>Welcome to My Personal Portfolio</h2>
 
             <p>
-                I am interested in technology, web development,
-                communication, and personal growth. I want to
-                improve my knowledge and build useful skills
-                for my future career.
+                Hello! My name is Ravindra Kumar Bista.
+                I am from Achham, Nepal, and currently studying
+                at Seoul Theological University in South Korea.
+                Welcome to my personal online business card!
             </p>
         </section>
 
-        <hr>
 
-        <!-- My Interests -->
-        <section id="interests">
-            <h2>My Interests</h2>
+        <!-- Horizontal Card Layout -->
+        <div class="content-wrapper">
 
-            <ul>
-                <li>Learning HTML and CSS</li>
-                <li>Exploring computer technology</li>
-                <li>Improving my English skills</li>
-                <li>Traveling and discovering new places</li>
-                <li>Reading and personal development</li>
-            </ul>
-        </section>
+            <!-- First Card -->
+            <section id="about" class="card">
 
-        <hr>
+                <h2>About Me</h2>
 
-        <!-- My Goals -->
-        <section id="goals">
-            <h2>My Top 3 Goals</h2>
+                <img
+                    src="R.JPG"
+                    alt="Profile cover image"
+                    class="profile-image"
+                >
 
-            <ol>
-                <li>Improve my programming and web development skills.</li>
-                <li>Improve my English communication skills.</li>
-                <li>Build a successful career in the future.</li>
-            </ol>
-        </section>
+                <p>
+                    I come from Achham, Nepal. I enjoy learning
+                    about technology, web development, and
+                    communication.
+                </p>
 
-        <hr>
+                <p>
+                    I am currently improving my HTML, CSS,
+                    English, and computer skills.
+                </p>
+
+                <p class="card-info">
+                    University: Seoul Theological University
+                </p>
+
+                <p class="card-info">
+                    Hometown: Achham, Nepal
+                </p>
+
+            </section>
+
+
+            <!-- Second Card -->
+            <section id="interests" class="card">
+
+                <h2>My Interests</h2>
+
+                <img
+                    src="https://picsum.photos/500/301"
+                    alt="Technology and learning"
+                    class="profile-image"
+                >
+
+                <ul>
+                    <li>Learning HTML and CSS</li>
+                    <li>Exploring computer technology</li>
+                    <li>Improving English communication</li>
+                    <li>Traveling and exploring new places</li>
+                    <li>Reading and personal development</li>
+                </ul>
+
+                <h3>My Top 3 Goals</h3>
+
+                <ol>
+                    <li>Improve my programming skills.</li>
+                    <li>Improve my English skills.</li>
+                    <li>Build a successful future career.</li>
+                </ol>
+
+            </section>
+
+        </div>
+
 
         <!-- Useful Links -->
-        <section id="links">
+        <section class="card links-section">
+
             <h2>Useful Links</h2>
 
             <ul>
@@ -112,19 +142,16 @@
                 </li>
             </ul>
 
-            <a href="#guestbook" class="button-link">
-                Go to Guestbook
-            </a>
         </section>
 
-        <hr>
 
         <!-- Guestbook -->
-        <section id="guestbook">
+        <section id="guestbook" class="card">
+
             <h2>Guestbook</h2>
 
             <p class="card-info">
-                Leave me a friendly message!
+                Please leave me a friendly message!
             </p>
 
             <form action="#" method="post">
@@ -159,19 +186,19 @@
                     required
                 ></textarea>
 
-                <button type="submit" class="submit-button">
+                <button type="submit">
                     Send Message
                 </button>
 
             </form>
+
         </section>
 
-        <hr>
 
         <!-- Footer -->
         <footer>
             <p>Created by Ravindra Kumar Bista</p>
-            <p>© 2026 My Online Business Card</p>
+            <p>© 2026 My Personal Portfolio</p>
         </footer>
 
     </div>
