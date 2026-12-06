@@ -1,307 +1,164 @@
 
-/* ==================================
-   GENERAL SETTINGS
-================================== */
-
+/* GLOBAL RESET */
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
+img {
+    max-width: 100%;
+    height: auto;
 }
 
+/* GENERAL STYLING */
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
     background-color: #f4f4f4;
-    color: #222222;
+    color: #222;
     line-height: 1.6;
-    transition: background-color 0.3s, color 0.3s;
 }
-
-/* ==================================
-   NAVIGATION
-================================== */
 
 header {
-    background-color: #ffffff;
-    padding: 18px 7%;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    border-bottom: 1px solid #dddddd;
-}
-
-.navigation {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.logo {
-    color: #168b42;
-    font-size: 25px;
-}
-
-.nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
-    list-style: none;
-}
-
-.nav-links a {
-    color: #222222;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.nav-links a:hover {
-    color: #168b42;
-}
-
-/* Dark Mode Button */
-
-.theme-button {
-    background-color: #222222;
-    color: #ffffff;
-    padding: 10px 16px;
-    border: none;
-    border-radius: 20px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.theme-button:hover {
-    background-color: #168b42;
-}
-
-/* ==================================
-   HERO SECTION
-================================== */
-
-.hero {
-    min-height: 420px;
-    padding: 90px 8%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    background-color: #1b4332;
+    color: white;
     text-align: center;
-    background: linear-gradient(135deg, #e4f5e9, #ffffff);
+    padding: 25px 15px;
 }
 
-.hero-content {
-    max-width: 750px;
+h1 {
+    font-size: 3rem;
+    margin: 10px 0;
 }
 
-.hero h1 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.hero h1 span {
-    color: #168b42;
-}
-
-.hero h2 {
-    margin-bottom: 15px;
-    color: #555555;
-}
-
-.hero p {
-    margin-bottom: 25px;
-}
-
-/* ==================================
-   GENERAL SECTIONS
-================================== */
-
-.section {
-    padding: 55px 8%;
-}
-
-.section-title {
-    color: #168b42;
-    text-align: center;
-    font-size: 30px;
-    margin-bottom: 30px;
-}
-
-/* ==================================
-   FLEXBOX CARDS
-================================== */
-
-.content-wrapper {
+nav {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
-    align-items: stretch;
+    justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 20px;
+    margin: 20px 0;
 }
 
-.card {
-    background-color: #ffffff;
-    border: 2px solid #dddddd;
-    border-radius: 12px;
-    padding: 20px;
-    margin: 10px 0;
-    flex: 1 1 300px;
-    min-width: 0;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
-}
-
-.card h3 {
-    color: #168b42;
-    margin: 15px 0 10px;
-}
-
-.card p {
-    margin-bottom: 10px;
-}
-
-.card ul,
-.card ol {
-    padding-left: 25px;
-    margin-bottom: 20px;
-}
-
-/* ==================================
-   PROFILE IMAGE
-================================== */
-
-.profile-image {
-    display: block;
-    max-width: 100%;
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 15px;
-}
-
-/* ==================================
-   WEEK 12: HOBBY LIST
-================================== */
-
-.hobby-card {
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-#hobby-list ul {
-    padding-left: 25px;
-    margin-top: 15px;
-}
-
-#hobby-list li {
-    margin-bottom: 10px;
-    padding: 8px;
-    background-color: #e8f5ec;
-    border-radius: 6px;
-}
-
-/* ==================================
-   WEEK 12: HOBBY GALLERY
-================================== */
-
-.gallery-card {
-    max-width: 700px;
-    margin: 0 auto;
-    text-align: center;
-}
-
-#gallery-image {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: 300px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 15px;
-}
-
-#gallery-counter {
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-/* ==================================
-   USEFUL LINKS
-================================== */
-
-.links-card {
-    max-width: 700px;
-    margin: 0 auto;
-}
-
-.links-card a {
-    color: #168b42;
+nav a {
+    color: white;
     text-decoration: none;
+    font-weight: bold;
 }
 
-.links-card a:hover {
+nav a:hover {
+    color: #b7e4c7;
     text-decoration: underline;
 }
 
-/* ==================================
-   BUTTONS
-================================== */
-
-.main-button {
-    display: inline-block;
-    background-color: #168b42;
-    color: #ffffff;
-    padding: 12px 24px;
-    border: none;
-    border-radius: 25px;
-    font-weight: bold;
-    text-decoration: none;
-    cursor: pointer;
-    margin-top: 12px;
-    transition: background-color 0.3s;
-}
-
-.main-button:hover {
-    background-color: #106b32;
-}
-
-/* ==================================
-   GUESTBOOK
-================================== */
-
-.guestbook-card {
-    max-width: 650px;
+/* SECTIONS AND CARDS */
+main {
+    width: 100%;
+    max-width: 1100px;
     margin: 0 auto;
+    padding: 20px;
 }
 
+.section {
+    margin-bottom: 35px;
+}
+
+.section h2 {
+    color: #1b4332;
+    border-bottom: 2px solid #95d5b2;
+    padding-bottom: 8px;
+}
+
+.card {
+    width: 100%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 25px;
+    border: 2px solid #333;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: 250px;
+    object-fit: cover;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+}
+
+/* HOBBY LIST */
+#hobby-list ul {
+    padding-left: 25px;
+}
+
+#hobby-list li {
+    margin-bottom: 8px;
+}
+
+/* GALLERY */
+.gallery-card {
+    text-align: center;
+}
+
+#gallery-img {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: 300px;
+    object-fit: cover;
+    margin: 0 auto 15px;
+    border-radius: 10px;
+}
+
+#gallery-description {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#gallery-counter {
+    color: #666;
+}
+
+/* BUTTONS */
+button {
+    background-color: #2d6a4f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    min-height: 44px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 8px 5px;
+}
+
+button:hover {
+    background-color: #1b4332;
+}
+
+/* FORM */
 form {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
 }
 
 input,
 textarea {
     width: 100%;
     padding: 12px;
-    border: 1px solid #bbbbbb;
-    border-radius: 6px;
-    background-color: #ffffff;
-    color: #222222;
-    font-size: 15px;
-}
-
-input:focus,
-textarea:focus {
-    outline: 2px solid #168b42;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 1rem;
 }
 
 textarea {
+    min-height: 100px;
     resize: vertical;
 }
 
@@ -309,136 +166,126 @@ textarea {
     margin-top: 20px;
 }
 
-.message-item {
-    background-color: #eeeeee;
-    padding: 12px;
-    margin-top: 10px;
-    border-left: 4px solid #168b42;
-    border-radius: 5px;
+.guestbook-entry {
+    border-top: 1px solid #ccc;
+    padding: 10px 0;
 }
 
-/* ==================================
-   FOOTER
-================================== */
-
+/* FOOTER */
 footer {
-    background-color: #222222;
-    color: #ffffff;
+    background-color: #1b4332;
+    color: white;
     text-align: center;
-    padding: 25px;
+    padding: 15px;
     margin-top: 30px;
 }
 
-/* ==================================
-   WEEK 11: DARK MODE
-================================== */
-
+/* DARK MODE */
 body.dark-mode {
     background-color: #121212;
-    color: #ffffff;
+    color: #f1f1f1;
 }
 
-body.dark-mode header {
+body.dark-mode header,
+body.dark-mode footer {
     background-color: #080808;
-    border-bottom-color: #333333;
-}
-
-body.dark-mode .logo,
-body.dark-mode .section-title,
-body.dark-mode .card h3 {
-    color: #1ed760;
-}
-
-body.dark-mode .nav-links a {
-    color: #ffffff;
-}
-
-body.dark-mode .nav-links a:hover {
-    color: #1ed760;
-}
-
-body.dark-mode .hero {
-    background: linear-gradient(135deg, #202020, #101010);
-}
-
-body.dark-mode .hero h1 span {
-    color: #1ed760;
-}
-
-body.dark-mode .hero h2 {
-    color: #cccccc;
 }
 
 body.dark-mode .card {
-    background-color: #202020;
-    border-color: #333333;
+    background-color: #242424;
+    color: #f1f1f1;
+    border-color: #777;
 }
 
-body.dark-mode #hobby-list li {
-    background-color: #303030;
-}
-
-body.dark-mode .links-card a {
-    color: #1ed760;
-}
-
-body.dark-mode .main-button {
-    background-color: #1ed760;
-    color: #000000;
-}
-
-body.dark-mode .main-button:hover {
-    background-color: #17b84e;
+body.dark-mode .section h2 {
+    color: #95d5b2;
 }
 
 body.dark-mode input,
 body.dark-mode textarea {
-    background-color: #303030;
-    color: #ffffff;
-    border-color: #555555;
+    background-color: #333;
+    color: white;
+    border-color: #777;
 }
 
-body.dark-mode .message-item {
-    background-color: #303030;
-    border-left-color: #1ed760;
+body.dark-mode #gallery-counter {
+    color: #ccc;
 }
 
-body.dark-mode .theme-button {
-    background-color: #1ed760;
-    color: #000000;
+/* TABLET */
+@media (min-width: 769px) and (max-width: 1024px) {
+    main {
+        max-width: 900px;
+        padding: 18px;
+    }
+
+    .card {
+        max-width: 90%;
+    }
 }
 
-/* ==================================
-   MOBILE RESPONSIVE DESIGN
-================================== */
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
 
-@media (max-width: 700px) {
-    .navigation {
+    header {
+        padding: 18px 12px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    nav {
         flex-direction: column;
+        gap: 10px;
     }
 
-    .nav-links {
-        justify-content: center;
-        gap: 12px;
+    nav a {
+        display: block;
+        padding: 8px;
     }
 
-    .hero h1 {
-        font-size: 28px;
+    main {
+        padding: 12px;
     }
 
-    .content-wrapper {
-        flex-direction: column;
+    .section {
+        margin-bottom: 25px;
     }
 
     .card {
         width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        margin: 15px 0;
     }
 
-    .section {
-        padding: 35px 5%;
+    .profile-image {
+        max-width: 100%;
+        height: auto;
     }
 
-    #gallery-image {
-        height: 220px;
+    #gallery-img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    button {
+        min-height: 44px;
+        width: auto;
+        max-width: 100%;
+        margin: 8px 0;
+    }
+
+    input,
+    textarea {
+        max-width: 100%;
+    }
+
+    footer {
+        padding: 12px;
     }
 }
