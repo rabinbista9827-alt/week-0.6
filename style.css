@@ -1,5 +1,8 @@
 
-/* General Settings */
+/* ==================================
+   GENERAL SETTINGS
+================================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,18 +15,23 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #121212;
-    color: #ffffff;
+    background-color: #f4f4f4;
+    color: #222222;
     line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
 }
 
-/* Navigation */
+/* ==================================
+   NAVIGATION
+================================== */
+
 header {
-    background-color: #080808;
+    background-color: #ffffff;
     padding: 18px 7%;
     position: sticky;
     top: 0;
     z-index: 100;
+    border-bottom: 1px solid #dddddd;
 }
 
 .navigation {
@@ -35,7 +43,7 @@ header {
 }
 
 .logo {
-    color: #1ed760;
+    color: #168b42;
     font-size: 25px;
 }
 
@@ -47,17 +55,37 @@ header {
 }
 
 .nav-links a {
-    color: white;
+    color: #222222;
     text-decoration: none;
     font-weight: bold;
     transition: color 0.3s;
 }
 
 .nav-links a:hover {
-    color: #1ed760;
+    color: #168b42;
 }
 
-/* Hero Section */
+/* Dark Mode Button */
+
+.theme-button {
+    background-color: #222222;
+    color: #ffffff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-button:hover {
+    background-color: #168b42;
+}
+
+/* ==================================
+   HERO SECTION
+================================== */
+
 .hero {
     min-height: 420px;
     padding: 90px 8%;
@@ -65,7 +93,7 @@ header {
     align-items: center;
     justify-content: center;
     text-align: center;
-    background: linear-gradient(135deg, #202020, #101010);
+    background: linear-gradient(135deg, #e4f5e9, #ffffff);
 }
 
 .hero-content {
@@ -78,31 +106,37 @@ header {
 }
 
 .hero h1 span {
-    color: #1ed760;
+    color: #168b42;
 }
 
 .hero h2 {
     margin-bottom: 15px;
-    color: #cccccc;
+    color: #555555;
 }
 
 .hero p {
     margin-bottom: 25px;
 }
 
-/* General Sections */
+/* ==================================
+   GENERAL SECTIONS
+================================== */
+
 .section {
     padding: 55px 8%;
 }
 
 .section-title {
-    color: #1ed760;
+    color: #168b42;
     text-align: center;
     font-size: 30px;
     margin-bottom: 30px;
 }
 
-/* Flexbox Cards */
+/* ==================================
+   FLEXBOX CARDS
+================================== */
+
 .content-wrapper {
     display: flex;
     flex-direction: row;
@@ -113,18 +147,18 @@ header {
 }
 
 .card {
-    background-color: #202020;
-    border: 2px solid #333333;
+    background-color: #ffffff;
+    border: 2px solid #dddddd;
     border-radius: 12px;
     padding: 20px;
     margin: 10px 0;
     flex: 1 1 300px;
     min-width: 0;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
 }
 
 .card h3 {
-    color: #1ed760;
+    color: #168b42;
     margin: 15px 0 10px;
 }
 
@@ -138,7 +172,10 @@ header {
     margin-bottom: 20px;
 }
 
-/* Profile Image */
+/* ==================================
+   PROFILE IMAGE
+================================== */
+
 .profile-image {
     display: block;
     max-width: 100%;
@@ -149,14 +186,17 @@ header {
     margin-bottom: 15px;
 }
 
-/* Useful Links */
+/* ==================================
+   USEFUL LINKS
+================================== */
+
 .links-card {
     max-width: 700px;
     margin: 0 auto;
 }
 
 .links-card a {
-    color: #1ed760;
+    color: #168b42;
     text-decoration: none;
 }
 
@@ -164,11 +204,14 @@ header {
     text-decoration: underline;
 }
 
-/* Buttons */
+/* ==================================
+   BUTTONS
+================================== */
+
 .main-button {
     display: inline-block;
-    background-color: #1ed760;
-    color: #000000;
+    background-color: #168b42;
+    color: #ffffff;
     padding: 12px 24px;
     border: none;
     border-radius: 25px;
@@ -180,10 +223,13 @@ header {
 }
 
 .main-button:hover {
-    background-color: #17b84e;
+    background-color: #106b32;
 }
 
-/* Guestbook */
+/* ==================================
+   GUESTBOOK
+================================== */
+
 .guestbook-card {
     max-width: 650px;
     margin: 0 auto;
@@ -199,16 +245,16 @@ input,
 textarea {
     width: 100%;
     padding: 12px;
-    border: 1px solid #555555;
+    border: 1px solid #bbbbbb;
     border-radius: 6px;
-    background-color: #303030;
-    color: white;
+    background-color: #ffffff;
+    color: #222222;
     font-size: 15px;
 }
 
 input:focus,
 textarea:focus {
-    outline: 2px solid #1ed760;
+    outline: 2px solid #168b42;
 }
 
 textarea {
@@ -220,23 +266,108 @@ textarea {
 }
 
 .message-item {
-    background-color: #303030;
+    background-color: #eeeeee;
     padding: 12px;
     margin-top: 10px;
-    border-left: 4px solid #1ed760;
+    border-left: 4px solid #168b42;
     border-radius: 5px;
 }
 
-/* Footer */
+/* ==================================
+   FOOTER
+================================== */
+
 footer {
-    background-color: #080808;
-    color: #aaaaaa;
+    background-color: #222222;
+    color: #ffffff;
     text-align: center;
     padding: 25px;
     margin-top: 30px;
 }
 
-/* Mobile Responsive Design */
+/* ==================================
+   WEEK 11: DARK MODE
+================================== */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode header {
+    background-color: #080808;
+    border-bottom: 1px solid #333333;
+}
+
+body.dark-mode .logo,
+body.dark-mode .section-title,
+body.dark-mode .card h3 {
+    color: #1ed760;
+}
+
+body.dark-mode .nav-links a {
+    color: #ffffff;
+}
+
+body.dark-mode .nav-links a:hover {
+    color: #1ed760;
+}
+
+body.dark-mode .hero {
+    background: linear-gradient(135deg, #202020, #101010);
+}
+
+body.dark-mode .hero h1 span {
+    color: #1ed760;
+}
+
+body.dark-mode .hero h2 {
+    color: #cccccc;
+}
+
+body.dark-mode .card {
+    background-color: #202020;
+    border-color: #333333;
+}
+
+body.dark-mode .links-card a {
+    color: #1ed760;
+}
+
+body.dark-mode .main-button {
+    background-color: #1ed760;
+    color: #000000;
+}
+
+body.dark-mode .main-button:hover {
+    background-color: #17b84e;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #303030;
+    color: #ffffff;
+    border-color: #555555;
+}
+
+body.dark-mode .message-item {
+    background-color: #303030;
+    border-left-color: #1ed760;
+}
+
+body.dark-mode .theme-button {
+    background-color: #1ed760;
+    color: #000000;
+}
+
+body.dark-mode .theme-button:hover {
+    background-color: #17b84e;
+}
+
+/* ==================================
+   MOBILE RESPONSIVE DESIGN
+================================== */
+
 @media (max-width: 700px) {
     .navigation {
         flex-direction: column;
