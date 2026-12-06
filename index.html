@@ -4,207 +4,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ravindra Kumar Bista | My Portfolio</title>
+    <meta name="description" content="My personal portfolio website">
+    <title>Ravindra Kumar Bista | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navigation -->
     <header>
-        <nav class="navigation">
-            <h2 class="logo">My Portfolio</h2>
+        <h1>Ravindra Kumar Bista</h1>
+        <p>Student at Seoul Theological University</p>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#hobbies">Hobbies</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#goals">Goals</a></li>
-                <li><a href="#guestbook">Guestbook</a></li>
-            </ul>
-
-            <button id="theme-button" class="theme-button" type="button">
-                🌙 Dark Mode
-            </button>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#interests">Interests</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#guestbook">Guestbook</a>
         </nav>
+
+        <button id="theme-button" type="button">Toggle Dark Mode</button>
     </header>
 
-    <!-- Home Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Hello, I'm <span>Ravindra Kumar Bista</span></h1>
-            <h2>Welcome to My Personal Portfolio</h2>
+    <main>
+        <section id="home" class="section">
+            <h2>Welcome to My Portfolio</h2>
+            <p id="greeting">Welcome!</p>
+            <p>This is my personal website, where I share information about myself, my interests, and my learning journey.</p>
+        </section>
 
-            <p>
-                I am a student at Seoul Theological University.
-                I come from Achham, Nepal, and I am learning
-                HTML, CSS, and JavaScript.
-            </p>
-
-            <a href="#about" class="main-button">
-                Learn More About Me
-            </a>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section">
-        <h2 class="section-title">About Me</h2>
-
-        <div class="content-wrapper">
-
+        <section id="about" class="section">
+            <h2>About Me</h2>
             <div class="card">
                 <img
-                    src="https://picsum.photos/600/400"
-                    alt="Portfolio profile landscape"
                     class="profile-image"
+                    src="R.JPG"
+                    alt="A landscape representing my profile"
                 >
-
                 <h3>Personal Information</h3>
-
                 <p><strong>Name:</strong> Ravindra Kumar Bista</p>
                 <p><strong>Hometown:</strong> Achham, Nepal</p>
                 <p><strong>University:</strong> Seoul Theological University</p>
-
-                <p>
-                    I enjoy learning new skills, exploring technology,
-                    and improving myself every day.
-                </p>
+                <p>I am a student interested in technology, web development, and learning new skills.</p>
             </div>
+        </section>
 
+        <section id="interests" class="section">
+            <h2>My Interests and Hobbies</h2>
             <div class="card">
-                <h3>My Interests</h3>
-
-                <ul>
-                    <li>Learning web development</li>
-                    <li>Technology and computers</li>
-                    <li>Traveling and exploring new places</li>
-                    <li>Learning English</li>
-                    <li>Personal development</li>
-                </ul>
-
-                <h3 id="goals">My Goals</h3>
-
-                <ol>
-                    <li>Improve my programming skills.</li>
-                    <li>Become confident in English.</li>
-                    <li>Complete my university studies.</li>
-                    <li>Build useful websites and projects.</li>
-                </ol>
+                <p>Here are some of my hobbies:</p>
+                <div id="hobby-list"></div>
             </div>
+        </section>
 
-        </div>
-    </section>
-
-    <!-- Week 12: Dynamic Hobby List -->
-    <section id="hobbies" class="section">
-        <h2 class="section-title">My Hobbies and Skills</h2>
-
-        <div class="card hobby-card">
-            <p>
-                These hobbies and skills are displayed dynamically
-                using a JavaScript array and for loop.
-            </p>
-
-            <!-- JavaScript will add the list here -->
-            <div id="hobby-list"></div>
-        </div>
-    </section>
-
-    <!-- Week 12: Optional Hobby Gallery -->
-    <section id="gallery" class="section">
-        <h2 class="section-title">My Hobby Gallery</h2>
-
-        <div class="card gallery-card">
-            <img
-                id="gallery-image"
-                src="https://picsum.photos/id/1015/700/400"
-                alt="Hobby gallery photo"
-            >
-
-            <p id="gallery-counter">Photo 1 of 4</p>
-
-            <button id="next-photo" class="main-button" type="button">
-                Next Photo →
-            </button>
-        </div>
-    </section>
-
-    <!-- Useful Websites -->
-    <section class="section">
-        <h2 class="section-title">Useful Websites</h2>
-
-        <div class="card links-card">
-            <p>Here are some websites I use for learning:</p>
-
-            <ul>
-                <li>
-                    <a href="https://www.w3schools.com/"
-                       target="_blank" rel="noopener noreferrer">
-                        W3Schools
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://developer.mozilla.org/"
-                       target="_blank" rel="noopener noreferrer">
-                        MDN Web Docs
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://github.com/"
-                       target="_blank" rel="noopener noreferrer">
-                        GitHub
-                    </a>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <!-- Guestbook -->
-    <section id="guestbook" class="section">
-        <h2 class="section-title">Guestbook</h2>
-
-        <div class="card guestbook-card">
-            <p>Leave a message for me!</p>
-
-            <form id="guestbook-form">
-                <label for="visitor-name">Your Name</label>
-
-                <input
-                    type="text"
-                    id="visitor-name"
-                    placeholder="Enter your name"
-                    required
+        <section id="gallery" class="section">
+            <h2>My Hobby Gallery</h2>
+            <div class="card gallery-card">
+                <img
+                    id="gallery-img"
+                    src="https://picsum.photos/id/1011/600/350"
+                    alt="Hobby gallery photo"
                 >
+                <p id="gallery-description">Learning Web Development</p>
+                <p id="gallery-counter">Photo 1 of 4</p>
+                <button id="next-photo" type="button">Next Photo</button>
+            </div>
+        </section>
 
-                <label for="visitor-message">Your Message</label>
+        <section id="guestbook" class="section">
+            <h2>Guestbook</h2>
+            <div class="card">
+                <form id="guestbook-form">
+                    <label for="visitor-name">Your Name:</label>
+                    <input
+                        type="text"
+                        id="visitor-name"
+                        placeholder="Enter your name"
+                        required
+                    >
 
-                <textarea
-                    id="visitor-message"
-                    placeholder="Write your message here"
-                    rows="4"
-                    required
-                ></textarea>
+                    <label for="visitor-message">Your Message:</label>
+                    <textarea
+                        id="visitor-message"
+                        placeholder="Write a message"
+                        required
+                    ></textarea>
 
-                <button type="submit" class="main-button">
-                    Submit Message
-                </button>
-            </form>
+                    <button type="submit">Submit Message</button>
+                </form>
 
-            <div id="guestbook-messages"></div>
-        </div>
-    </section>
+                <div id="guestbook-messages"></div>
+            </div>
+        </section>
+    </main>
 
-    <!-- Footer -->
     <footer>
-        <p>© 2026 Ravindra Kumar Bista | My Personal Portfolio</p>
-        <p>Made with HTML, CSS, and JavaScript.</p>
+        <p>&copy; 2026 Ravindra Kumar Bista. All rights reserved.</p>
     </footer>
 
-    <!-- Connect JavaScript -->
     <script src="script.js"></script>
-
 </body>
 </html>
